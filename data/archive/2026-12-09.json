@@ -1,0 +1,53 @@
+{
+ "model": "Agile (long and short TA signals, t>3)",
+ "asof": "2026-12-09",
+ "published_utc": "2026-12-09T21:02:02Z",
+ "preview": false,
+ "provisional": true,
+ "position": 10.0,
+ "previous": 0.0,
+ "previous_date": "2026-12-08",
+ "previous_since": "2026-12-08",
+ "last_change": {
+  "date": "2026-12-09",
+  "from": 0.0,
+  "to": 10.0
+ },
+ "position_lo": 10.0,
+ "previous_lo": 0.0,
+ "previous_since_lo": "2026-12-08",
+ "last_change_lo": {
+  "date": "2026-12-09",
+  "from": 0.0,
+  "to": 10.0
+ },
+ "parts": {
+  "lt": 0.0,
+  "st": 10.0,
+  "short": 0.0
+ },
+ "signals": {
+  "long": 2,
+  "short": 0
+ },
+ "day": {
+  "model": 0.0,
+  "model_lo": 0.0,
+  "qqq": 0.61,
+  "spx": 0.01
+ },
+ "carried": [
+  "#NYSEADVR",
+  "#NYSEHL",
+  "$VXN",
+  "#NYSEHI",
+  "#NYSEADV",
+  "#NYSEUNC",
+  "#NYSELO",
+  "#NYSEDEC"
+ ],
+ "qqq_close": 653.69,
+ "built_utc": "2026-12-09T21:02:46Z",
+ "run_data": "yahoo today",
+ "run": "close"
+}
