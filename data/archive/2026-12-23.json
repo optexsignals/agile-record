@@ -51,5 +51,35 @@
  "qqq_close": 668.47,
  "built_utc": "2026-12-23T21:00:45Z",
  "run_data": "yahoo today",
- "run": "close"
+ "run": "close",
+ "corrections": [
+  {
+   "utc": "2026-12-23T21:36:11Z",
+   "position": -50.0,
+   "parts": {
+    "lt": 0.0,
+    "st": 0.0,
+    "short": -50.0
+   },
+   "signals": {
+    "long": 0,
+    "short": 1
+   },
+   "run": "recheck"
+  }
+ ],
+ "correction": {
+  "utc": "2026-12-23T21:36:11Z",
+  "position": -50.0,
+  "parts": {
+   "lt": 0.0,
+   "st": 0.0,
+   "short": -50.0
+  },
+  "signals": {
+   "long": 0,
+   "short": 1
+  },
+  "run": "recheck"
+ }
 }
