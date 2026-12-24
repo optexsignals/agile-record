@@ -1,0 +1,55 @@
+{
+ "model": "Agile (long and short TA signals, t>3)",
+ "asof": "2026-12-24",
+ "published_utc": "2026-12-24T18:00:17Z",
+ "preview": false,
+ "provisional": false,
+ "position": -50.0,
+ "previous": -50.0,
+ "previous_date": "2026-12-23",
+ "previous_since": "2026-12-23",
+ "last_change": {
+  "date": "2026-12-23",
+  "from": -20.0,
+  "to": -50.0
+ },
+ "position_lo": 0.0,
+ "previous_lo": 0.0,
+ "previous_since_lo": "2026-12-23",
+ "last_change_lo": {
+  "date": "2026-12-23",
+  "from": 10.0,
+  "to": 0.0
+ },
+ "parts": {
+  "lt": 0.0,
+  "st": 0.0,
+  "short": -50.0
+ },
+ "signals": {
+  "long": 0,
+  "short": 1
+ },
+ "day": {
+  "model": -0.26,
+  "model_lo": 0.0,
+  "qqq": 0.53,
+  "spx": 0.71
+ },
+ "carried": [],
+ "breadth": {
+  "source": "WSJ",
+  "asof": "12:45 PM EST 12/24/26",
+  "at_et": "2026-12-24T12:45",
+  "adv": 2114.0,
+  "dec": 526.0,
+  "unc": 53.0,
+  "hi": 40.0,
+  "lo": 51.0,
+  "advr": 2.8974
+ },
+ "qqq_close": 680.84,
+ "built_utc": "2026-12-24T18:00:47Z",
+ "run_data": "yahoo today",
+ "run": "close"
+}
